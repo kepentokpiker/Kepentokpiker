@@ -28,7 +28,7 @@
 | Area | Repository | Highlights |
 | :--- | :--- | :--- |
 | **Kernel** | [`kernel-linux`](https://github.com/kepentokpiker/kernel-linux) | Eksperimen dan *tuning* kernel Linux berbasis C |
-| **Boot &amp; Init** | [`Kamiwarga`](https://github.com/kepentokpiker/Kamiwarga) &amp; [`Kamiwarga-linux`](https://github.com/kepentokpiker/Kamiwarga-linux) | Alur *init* / *boot* level rendah dan ekosistem Linux |
+| **Boot &amp; img** | [`Kamiwarga`](https://github.com/kepentokpiker/Kamiwarga) &amp; [`Kamiwarga-linux`](https://github.com/kepentokpiker/Kamiwarga-linux) | Alur *init* / *boot* level rendah dan ekosistem Linux |
 | **Packaging** | [`Anykernel`](https://github.com/kepentokpiker/Anykernel) | *Workflow* *packaging* dan *flashing* kernel dengan Shell |
 | **Android Runtime** | [`ipad-zygisk-module`](https://github.com/kepentokpiker/ipad-zygisk-module) | Modul dan utilitas *runtime* Android berbasis C++ |
 
