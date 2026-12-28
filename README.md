@@ -1,16 +1,24 @@
-## Hi there 👋
+<h1 align="center">Kepentokpiker</h1>
+<p align="center">Linux / Android Kernel, Boot &amp; Low-Level Tooling</p>
 
-<!--
-**kepentokpiker/Kepentokpiker** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=kepentokpiker&style=flat-square" alt="Views" />
+  <img src="https://img.shields.io/github/followers/kepentokpiker?style=flat-square" alt="Followers" />
+</p>
 
-Here are some ideas to get you started:
+## Tech Stack
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=c,cpp,linux,bash,git,cmake,py&theme=dark" />
+  </a>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Highlights
+- **Kernel &amp; Boot:** Eksperimen `kernel-linux`, `Anykernel`, serta alur `Kamiwarga-init-linux` / `Kamiwarga-linux`.
+- **Android Runtime:** Modul dan utilitas seperti `ipad-zygisk-module`.
+
+## Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kepentokpiker&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kepentokpiker&layout=compact&theme=tokyonight" alt="Top Languages" />
+</p>
