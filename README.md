@@ -1,8 +1,7 @@
 <div align="center">
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=170&section=header&text=Kepentokpiker&fontSize=42&fontColor=f8fafc&animation=twinkling&fontAlignY=35&desc=Linux%20%2F%20Android%20Kernel%2C%20Boot%20%26%20Low-Level%20Tooling&descAlignY=58&descAlign=50" alt="Kepentokpiker Banner" />
-
-  <br />
+  <h1>Kepentokpiker</h1>
+  <p><strong>Linux / Android Kernel, Boot &amp; Low-Level Tooling</strong></p>
 
   <a href="https://github.com/kepentokpiker?tab=repositories">
     <img src="https://img.shields.io/github/followers/kepentokpiker?style=for-the-badge&logo=github&color=0f172a&labelColor=1e293b" alt="Followers" />
@@ -38,15 +37,7 @@
 ## GitHub Metrics
 
 <div align="center">
-
-  | Overview | Languages |
-  | :---: | :---: |
-  | <img src="https://github-readme-stats.vercel.app/api?username=kepentokpiker&show_icons=true&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0&ring_color=0ea5e9" alt="GitHub Stats" /> | <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kepentokpiker&layout=compact&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0&langs_count=6" alt="Top Languages" /> |
-
-  <br />
-
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=kepentokpiker&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=0ea5e9&currStreakLabel=38bdf8" alt="GitHub Streak" />
-
 </div>
 
 <br />
